@@ -1,0 +1,33 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Dependencies and generated output
+**/node_modules/
+**/vendor/
+**/.next/
+**/out/
+**/build/
+**/public/build/
+**/public/hot
+**/public/storage
+**/storage/*.key
+**/storage/pail
+
+# Logs, caches, and local tooling
+*.log
+**/.phpunit.cache/
+**/.phpunit.result.cache
+**/bootstrap/cache/*.php
+**/.codex/
+**/.cursor/
+**/.idea/
+**/.vscode/
+**/.zed/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
